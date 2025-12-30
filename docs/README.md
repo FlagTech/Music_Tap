@@ -28,7 +28,7 @@
 ## 🔗 相關連結
 
 - [← 返回專案首頁](../README.md)
-- [GitHub Repository](https://github.com/你的帳號/music-tap)
+- [GitHub Repository](https://github.com/FlagTech/Music_Tap)
 
 ## 📝 文檔維護
 
